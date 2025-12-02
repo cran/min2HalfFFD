@@ -1,0 +1,17 @@
+2db85134d46fbab5eb2a368c2d76b692 *DESCRIPTION
+bd89b2d67525507a9b3f439ac11c5e0b *NAMESPACE
+0e30cb2be68a8056f47fd3e2bd3dcca6 *R/minHalfFact.R
+8bf7e649b4a3b2c5d88344d77803ce63 *R/run_app.R
+79db45d50e516658afef65bc46554d4b *README.md
+b22183693dca93502cbce97297008476 *build/vignette.rds
+578344b752ace2a62de95aecc3c648c7 *inst/doc/min2HalfFFD.R
+e224b96061fa445f6f3c7f5cf745623f *inst/doc/min2HalfFFD.Rmd
+cd6e3bbc110d65f5069c6c593f0fcce9 *inst/doc/min2HalfFFD.html
+cba1645e23c289294f8c4d95e70841d5 *inst/shinyapp/app.R
+f5e71fb3a7770c93bac626cde45d80f3 *man/minimal.2halfFFD.Rd
+e0ec3dfb767384f5d0a9b89262575093 *tests/testthat.R
+e3dc7ec8dfeef48485119d10bb08aeb3 *tests/testthat/test-minHalfFact.R
+b28d65a2e84e82ea657f5cc267d19999 *vignettes/figures/app-screenshot.png
+546775fa3331955e125ab7eee2ec9ddf *vignettes/figures/result-screenshot.png
+a7f691b0309eb2f174a9c00fdfb4a2c4 *vignettes/figures/result1-screenshot.png
+e224b96061fa445f6f3c7f5cf745623f *vignettes/min2HalfFFD.Rmd
